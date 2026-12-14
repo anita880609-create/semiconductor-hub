@@ -1,0 +1,92 @@
+name: SemiHub News Update
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: semihub-news
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch semiconductor news
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          import urllib.parse
+          import xml.etree.ElementTree as ET
+          import json
+          from datetime import datetime, timezone
+
+          topics = [
+              "半導體",
+              "台積電 先進製程",
+              "CoWoS 先進封裝",
+              "AI 晶片 GPU",
+              "HBM 記憶體",
+              "半導體設備 材料",
+              "半導體供應鏈",
+              "半導體 智慧製造"
+          ]
+
+          data = {}
+          for topic in topics:
+              query = urllib.parse.quote(topic + " when:7d")
+              url = (
+                  "https://news.google.com/rss/search?q="
+                  + query
+                  + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+              )
+
+              request = urllib.request.Request(
+                  url,
+                  headers={"User-Agent": "Mozilla/5.0"}
+              )
+
+              with urllib.request.urlopen(
+                  request, timeout=30
+              ) as response:
+                  root = ET.fromstring(response.read())
+
+              articles = []
+              for item in root.findall("./channel/item")[:15]:
+                  articles.append({
+                      "title": item.findtext("title", ""),
+                      "link": item.findtext("link", ""),
+                      "pubDate": item.findtext("pubDate", ""),
+                      "source": item.findtext("source", ""),
+                      "category": topic
+                  })
+
+              data[topic] = articles
+
+          result = {
+              "updated": datetime.now(timezone.utc).isoformat(),
+              "categories": data
+          }
+
+          with open("news.json", "w", encoding="utf-8") as f:
+              json.dump(
+                  result, f,
+                  ensure_ascii=False, indent=2
+              )
+          PY
+
+      - name: Save news
+        run: |
+          git config user.name "SemiHub Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update semiconductor news"
+            git push
+          fi
