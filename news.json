@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:40:46.352638+00:00",
+  "updated": "2026-12-21T19:03:54.528821+00:00",
   "categories": {
     "半導體": [
       {
@@ -24,31 +24,10 @@
         "category": "半導體"
       },
       {
-        "title": "AI推論重塑晶片需求 2030年全球半導體市場規模上看2.69兆美元 - 資誠聯合會計師事務所PwC Taiwan",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MX0U2S240UXJVWWJJVXhCU0pWa0VPckp5ck1zQ0JFTFJHVlhTNHZqUlRsZFEtWVRCYjY2bW5Cb0MtZHp6LVpfbmNNTk1lSHg4bEFrNTRqSEJQWXZSRWloZTM2Uk80dW5UNTVoSQ?oc=5",
-        "pubDate": "Mon, 21 Dec 2026 05:26:03 GMT",
-        "source": "資誠聯合會計師事務所PwC Taiwan",
-        "category": "半導體"
-      },
-      {
-        "title": "成大攜手聯華電子布局矽光子前瞻技術 深化產學合作共創半導體新未來 - 國立成功大學 National Cheng Kung University",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XMGtDaGRNNDltWlVaZVJyR0E2QXU4NngtcjRka0ZiZE56QzNuYXB6Z2xqTExoVzlzaEZGdE5fbEpTYlJZRnd6NmI0VWZXbzJYYk5KYnJiTmdpZGxrQ21YSXFEc2lmaUNkLWlfZ01VQQ?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 07:54:09 GMT",
-        "source": "國立成功大學 National Cheng Kung University",
-        "category": "半導體"
-      },
-      {
         "title": "把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIQ0RuVndGYWRKSTBKVWtWQUMxVkF6ZkFfVEoyMGZxaElIMEV4OTBPRVloUk81cV9WQ1NPNTNJQVV6YUFoMGIzNXczNUNqLXA3OWVCQmhLcHZVZ9IBX0FVX3lxTE9aWVY3M1A1Yk56MkpNbnNKYXVpMXdCMF80MzhKVEFsQW1HOGFySTg0NktGM24za3ljYlhXaUVLZ0xfWEMzOTdzN0NiSUFzaXdiMGFrMjRmR3JZSTRNV0Nj?oc=5",
         "pubDate": "Sun, 20 Dec 2026 09:21:24 GMT",
         "source": "經濟日報",
-        "category": "半導體"
-      },
-      {
-        "title": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUWlUMFAxQXpEdUppZnF0M2JxZFU4bjNZcFBqNE5RNTVKLUU3cHdqamtUeEZsdHhyZzcwanVjSkY5bE00VlUtdzlEclRSQk0?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 05:10:03 GMT",
-        "source": "鉅亨網",
         "category": "半導體"
       },
       {
@@ -66,10 +45,10 @@
         "category": "半導體"
       },
       {
-        "title": "產品更新縮短至九個月！SEMI 揭 AI 時代半導體材料業「五大轉變」 - TechNews 科技新報",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcWZQck15UF85aFEwX3prMmVMRWVLZlVkOFNSZGlMZlJONFprSlVHRzIyT0dQQXhiZzc0X2ZZRWotSWEwTEdTbTBGYy02YUlyaFVoWUpCbFZCRWRuY09rZVp0VDlrQQ?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 09:53:51 GMT",
-        "source": "TechNews 科技新報",
+        "title": "硬體及半導體漏洞管理面臨挑戰，美國NIST研議CPE 3.0、檢視CVSS適用性，HBOM自動產生能力待強化 - iThome",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PN0RMdU5xcVRpbUFSTHd0MUN1SDd6TFFUVWIzTXVJVHZ0eVBSREhKSHgwWERqQ3JydTJtTnVKQlZHY3REY2ZQNGdDbEhfQQ?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 07:54:29 GMT",
+        "source": "iThome",
         "category": "半導體"
       },
       {
@@ -80,17 +59,24 @@
         "category": "半導體"
       },
       {
+        "title": "產品更新縮短至九個月！SEMI 揭 AI 時代半導體材料業「五大轉變」 - TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcWZQck15UF85aFEwX3prMmVMRWVLZlVkOFNSZGlMZlJONFprSlVHRzIyT0dQQXhiZzc0X2ZZRWotSWEwTEdTbTBGYy02YUlyaFVoWUpCbFZCRWRuY09rZVp0VDlrQQ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 09:53:51 GMT",
+        "source": "TechNews 科技新報",
+        "category": "半導體"
+      },
+      {
+        "title": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUWlUMFAxQXpEdUppZnF0M2JxZFU4bjNZcFBqNE5RNTVKLUU3cHdqamtUeEZsdHhyZzcwanVjSkY5bE00VlUtdzlEclRSQk0?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 05:10:03 GMT",
+        "source": "鉅亨網",
+        "category": "半導體"
+      },
+      {
         "title": "台積電、三星電子齊加碼德州打造美國半導體製造重鎮| 科技 - 中央社 CNA",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nMTJTQXlTNnVaOXhQVEp4aVF6VHA5eGY1RC1iZktFREdJMGoySGUwUlRNR2RzSHA3Uk53MHJ1a29FWGFXMHY4aW92R1lnVW9EUncxV21ZLXZPeXF0TXc?oc=5",
         "pubDate": "Thu, 17 Dec 2026 05:47:00 GMT",
         "source": "中央社 CNA",
-        "category": "半導體"
-      },
-      {
-        "title": "AI 半導體：更快大規模製圖 | 西門子 - Siemens",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQlVoU043NEN0T214ZkRXQlBQRlR1amZZWFhWM2xWdVpRcG9HZVppMEkybU5WYTJTSkpBVF9hc2o1R0xKd1d3aDNHM0xmZmkxUmJZTFd4dUE4NU9TbW9yRmxXRDZNWnZGQmxTTmVnMGpCQXc4aEYxUS16ZVFjZVBnNDJWcnhKalpBRTBEbmNFcmlPcUhRZVRLRko4Nk9MX0RuTWY0YlJ0RlY3d1BPMUdIMWJ3?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 22:25:16 GMT",
-        "source": "Siemens",
         "category": "半導體"
       },
       {
@@ -105,6 +91,20 @@
         "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPTW5GN05wQ3hUaHJPeHBCdm9fb2U4cEZXcmNtYWY5ZGppRmVqVnR1a2RVRWZMQWJfc1dZZUlWcHJfSFBlYXRfek82ei1kSV9Xb0p3QXZzWnIyOFhja3FuQ09weFhXUDJUMk1obS1WTVZ3eThQdTlLNFY1dWFIcDFWUzlDOFBqdnpFM0FZOGpRQndjcFNKTU1MQWVwdVcxcGlKandFX2wtSnlGS2FpMlczSXFqTFZGVlMwVE1GWV9YVnEwaXJINHRiVWJXZF9DWnVqUWozUWVodlFrZFFhQWswTGN1aHVFUjZfSDlHY2JnbHhHU2FyYWN2SnlKdWtjaU1mZnhZNUlETDdua25ud1BOeVU5NDZuaEh3R1NKbmZvMkFxbXB1aHpZZzR0SE5nVlQyXzFMODBCdS1sZ1QzSUJEN1h6dzdDaHRMZENWSkRqWklNcXNzcHdZXzR5QVpSR1BDTGVycTFpbkJoOHgyVHZhLTM5ZlE2YVNkUTNpazYyd2s0c0s4eHhHRzB5VDZJblJ0UzhDY3VEejU?oc=5",
         "pubDate": "Mon, 14 Dec 2026 21:44:49 GMT",
         "source": "Yahoo新聞",
+        "category": "半導體"
+      },
+      {
+        "title": "市場憂心日半導體設備股下跌| 國際焦點| 全球 - udn",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WTExFNHVCNWhrTFZIOEUtUWQ0akVCRjhyUjVqaHpHbmJwS3ZGTWlKaHhuQjEtWEFJbGdIcGhVNjFkRnR2cmNOZjFzM3pNRXBH?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 16:05:46 GMT",
+        "source": "udn",
+        "category": "半導體"
+      },
+      {
+        "title": "IDC警告：半導體產業可能於2028年迎來修正 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4OTdOMWxUQ0xTSUtTVzU2LTNYNjA3SHlpeFN5aHB0c2EwNWI1dkJpellzcWxjN0s1V2FkSXpFUnh1QmgwU2hEVW5nN0R6R2dONmt4YVI4V2Vaam9jTFUw0gFkQVVfeXFMUHRmb0lYRUlIVHc2a1dlTEMxcVJGTG9BQnRZVGNyTEVaeFNMdkR2RFZlQnNLQ05BM2FyN1FrWm96Zk1WUl93VDBPWDlybjNIcEJudlJWOGFJcktWS1VlWm5iOU1xNw?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 02:47:18 GMT",
+        "source": "自由財經",
         "category": "半導體"
       }
     ],
@@ -124,10 +124,10 @@
         "category": "台積電 先進製程"
       },
       {
-        "title": "台積電宣布德州建新廠 經長：最先進製程只會在台灣 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hZVItcWZZNF85bnhsUnp1ZEI4WFpiSkp6TlM5NmZWRkVSbExNalB1ZTF1V0Ezc1ZYazNUZUM5SnJwekdKVVNUVnZuWk1nYm1y0gFWQVVfeXFMTl9xTWt5clpEbUJqX0ZBTnItYWtXMTRXRXdLV1dKQUpFU0FTRmpucXYzaXQ1UFJqVm1JeFZzcU5pZFlFckVwc0oxUkFRVlQ5QjhKUmNnQ0E?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 03:19:47 GMT",
-        "source": "UDN",
+        "title": "2030年市占將狠甩對手！先進封裝戰 台積電大贏家 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDb3RNak5NVEtJMUNjdklfZ3RtdE44aUJwbGVxSkV3bzRHWjdDQ3VQMzNnWmZFX3pPNTNrN1lVWGNaYTZ2d19UcDMzQXoxQkxrX3JXM21rWDdrd9IBX0FVX3lxTE11a21sWFgtODVnX01FQVl1cnRqTGNLWmJDTUNySDgwcTFlR3RQQjUyNXU3VmJjbnh4Z25sRUlZYVVKQzhvdWRneFFEYXF5d2FKbkZuRlQwMy1rTWRuMUFB?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
+        "source": "經濟日報",
         "category": "台積電 先進製程"
       },
       {
@@ -194,17 +194,10 @@
         "category": "台積電 先進製程"
       },
       {
-        "title": "台積電德州、亞利桑那雙基地成形！專家揭美國先進製程分工布局 - 壹蘋新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2Fkd0JTVllGTEwtRkc0MXJqZUw1VkpkS1BlU3B6RFI1MjA4SEFKQnJUbHBOYkwxMkFkVWFJNFE1c0I1RkY0ZGJkQ0lkYjVjNjJIMlBES2dXNzBlSEU3aDY4c2tnaFlRX2N0ZldtY3IxSHFoUnhEeWZ6OVhxMXVJUWJn?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 03:49:00 GMT",
-        "source": "壹蘋新聞網",
-        "category": "台積電 先進製程"
-      },
-      {
-        "title": "2030年市占將狠甩對手！先進封裝戰 台積電大贏家 | 產業熱點 | 產業 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDb3RNak5NVEtJMUNjdklfZ3RtdE44aUJwbGVxSkV3bzRHWjdDQ3VQMzNnWmZFX3pPNTNrN1lVWGNaYTZ2d19UcDMzQXoxQkxrX3JXM21rWDdrdw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 17:24:41 GMT",
-        "source": "經濟日報",
+        "title": "台積電宣布德州建新廠 經長：最先進製程只會在台灣 - udn",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hZVItcWZZNF85bnhsUnp1ZEI4WFpiSkp6TlM5NmZWRkVSbExNalB1ZTF1V0Ezc1ZYazNUZUM5SnJwekdKVVNUVnZuWk1nYm1y0gFWQVVfeXFMTl9xTWt5clpEbUJqX0ZBTnItYWtXMTRXRXdLV1dKQUpFU0FTRmpucXYzaXQ1UFJqVm1JeFZzcU5pZFlFckVwc0oxUkFRVlQ5QjhKUmNnQ0E?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 03:19:47 GMT",
+        "source": "udn",
         "category": "台積電 先進製程"
       },
       {
@@ -213,13 +206,20 @@
         "pubDate": "Thu, 17 Dec 2026 10:57:42 GMT",
         "source": "Yahoo新聞",
         "category": "台積電 先進製程"
+      },
+      {
+        "title": "美德州宣布台積電蓋2奈米新廠 我經濟部長：最先進製程留台灣 - 公視新聞",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LdXFORDlpTDhmR1ZhdUI1NEt1WTlRZXdTTldYMldKZTFPNC1SaDI4TmxoT28zb2xQUVVUNTFtMndPTHZUT0VJbUZIZUlRa2c?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 06:38:29 GMT",
+        "source": "公視新聞",
+        "category": "台積電 先進製程"
       }
     ],
     "CoWoS 先進封裝": [
       {
         "title": "2030年市占將狠甩對手！先進封裝戰 台積電大贏家 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDb3RNak5NVEtJMUNjdklfZ3RtdE44aUJwbGVxSkV3bzRHWjdDQ3VQMzNnWmZFX3pPNTNrN1lVWGNaYTZ2d19UcDMzQXoxQkxrX3JXM21rWDdrd9IBX0FVX3lxTE11a21sWFgtODVnX01FQVl1cnRqTGNLWmJDTUNySDgwcTFlR3RQQjUyNXU3VmJjbnh4Z25sRUlZYVVKQzhvdWRneFFEYXF5d2FKbkZuRlQwMy1rTWRuMUFB?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 17:24:41 GMT",
+        "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
         "source": "經濟日報",
         "category": "CoWoS 先進封裝"
       },
@@ -252,6 +252,13 @@
         "category": "CoWoS 先進封裝"
       },
       {
+        "title": "《美股主題週報》先進封裝—TSM、AMKR、ONTO - 台視全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX3lEUGxvVmptR3NWaFMzTVk4MkhRa2FRYVhCaS1LSXdjQjQ4OWIzWG9uU0lpYkhqMmFHZXdIenBRM1d5R1hVajJlSXp6LWphOUcyOTcyOFhycUNTd2RWWTgwcUhleHRqQWV3NzBRcTZRUTVSWDFsT2pSU3dYRXFsOGhjZ1hFLTVSSmRTQl95MS1DUQ?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 08:21:29 GMT",
+        "source": "台視全球資訊網",
+        "category": "CoWoS 先進封裝"
+      },
+      {
         "title": "Rubin晶片放量延後、Google TPU受限！小摩首度下修CoWoS封裝需求預測：1原因2028台積電擴產速度慢 - Yahoo股市",
         "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxORUpLYXQ4VHAzSllTRk4xaXI2dm1kTDh6SGtDYjVETDNZVWFSZlhCWnRSTzNaUjgtLXZxTXMxeDNzS3VTU19NcFdQRjdVX1BMY0ZIUHdHSHNZdmh3Q00tazNMQmRIM2NsajI1QTBZWlFQVDFEYXYtdXJrSEQ4S2VYaWVBd2tCQjQxUFZ6VGtSMUxJeEh4dGkwNC14ck9keGhDWk01aFBQVDE3bXRjRDRCTENzQkVMQ0JRdzFPZ0kyc2FVb2tXNXRZM045Q3d4aUZ0MEpKX1N0R3djczh4WkRteDFvb1Vtdk9IMWtfR3VUaFE0OEcxQVNrcE84dmhRa3RFemg0eHY5TlpBOXFrcEZNbnR1YlJtU3ZObktER2txZG1CdndxWF83VWhLYkFTd2ZtOUlENG1Wc2JHM0l0eGZBb0RoZGdwNU10MUQwMVBlaE5nRkQycWhQMDNvRVdrdGNSS2lYN3hBNG42ZU5HeXMtVDlJYUV2c1FELS16dXVCakNoUTY4aDFiVXFBY3hzcmh4YkhHRVBKbmE3ZnQydEVNT01CUno0QVhMV25HR29QcjVPOEJtSl9WMFpNM1d3VEJoUFEzYjJjeFZSVzlmVmpObmNnbHRXTmlfLU1VWnNzN3hyTmw2Z1oydw?oc=5",
         "pubDate": "Sun, 20 Dec 2026 03:34:34 GMT",
@@ -266,6 +273,13 @@
         "category": "CoWoS 先進封裝"
       },
       {
+        "title": "矽光子CPO 是什麼？量子金鑰QKD 點火？2026 矽光子概念股與光通訊產業鏈一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTGNvSk9RYU5kalBLSVhzLXdMeXZFSXBuZF9yaUtLcFd4bWRQVDNOU2d6UlpUcHltelZVb2xSRVVDeVdqLWlCQm02QXZ6b3dfaWhBRnBReUxwYVdabjVYbXpjZkhiVjdZVXVfaUlFSXhhS2NwVVoyM0tKOUZBaW9aeTlHSm9icDhSc2xRRUFlcmxtaldSbTNrMmEwQ01wRXJkY3VfODBaMW9QS253b2poNnVWY3BNUG1RR3lSZXJmRGRBWFZ6d01aWTdOZDdmbExldldwRVAzZWlfM2JJSDkyYk1ndkg5bWhEUndheGVYMFpJWUg4eVFIdzhxaGR6LWZ6dVM3MWZ4Tjdzd245emViaU9nYnplLVdEZGh6Q0haU0ZlREo3d2hlWURCV3ZPWVI2N1BMWWVCaFViM3FpNmd4Vk9jVWdUNWJwUHk3Znk3S3lUSGtmbGU3VWYxQW84TlNNMnhjSUotVDFfa3g4UTM4NUFRT3c1dHFLcGpGU04xdm5xa2tqYmJWaVlyMkNhMHVwV09yM29rVEJaMS11VzZleHh6X2cxVU03Tk5Ia2VKMkZKNXJYSVpDZzBRU2l6Z3F4Z2F0Z1hRYmszWFl5X2d3Qk5CaTBldGxMQko0NEhiZmVBUWM?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 09:52:49 GMT",
+        "source": "永豐金證券",
+        "category": "CoWoS 先進封裝"
+      },
+      {
         "title": "Rubin 放量延後！小摩兩年來首砍台積電 CoWoS 預測，輝達、AMD、Google 需求大洗牌 - TechNews 科技新報",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xc2pjdkgwNktZbUxJb2kwZ09Ydm45THVqZXoyS1hBdWVmYm1CMUlQbDZjUWlNTUZCRmNWdXMtWkZTVFdQYk85NlVTU05ZMEZwRzRBTHFoTmZ4VUZEcGtmWUlheG9USDI1TzljS28yazBLbjFzbW9oV2xPTE9WaUU?oc=5",
         "pubDate": "Mon, 21 Dec 2026 02:48:40 GMT",
@@ -273,52 +287,38 @@
         "category": "CoWoS 先進封裝"
       },
       {
-        "title": "台積電先進封裝 台美兩地擴產 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBELUl0RTRRTm5nb2RERlJFLXE0WURCSkd3QktOZWU4N2Q5LTVWVGVBdG9xSk5BbGk2bzM0V1czSjIwZVRIdy03QzdkX2t0ZHJoeHNrREo0Zm1hd9IBX0FVX3lxTE5YMUlHOWhZVXBNaWlkMmxXUEZEaEIyZWZFZWxpUGt2SE5CZUsteFlZdmJfQVk4MmhtVzh3a3BGWEY3RkxXWFJVbmVKZTNDU0dBd3JXMUhtaWlXY3ppcVZ3?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 17:21:24 GMT",
-        "source": "經濟日報",
+        "title": "台積電還好嗎？　小摩「這原因」砍CoWoS封裝需求預測 | 財經 | CTWANT - CTWANT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mT0VERURXODBBREZpMTVTM0pKZmJ6X0lCdmtQa1Q5U0lHUldFWGJBLWN5RlB6VmVzcktyVWdMLUpndWNzQ2NJaERNNm5lVG_SAVRBVV95cUxQLXhWRGM3M3gzZ001N2N1U0RkazZ0QWRzblg4QmllNU5fcVJzUlhQN0p3cXBhcGpPOWEtXzAtMmdLN0JKc0kzQnJycUFNZTFhNnZ3aFA?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 06:47:15 GMT",
+        "source": "CTWANT",
         "category": "CoWoS 先進封裝"
       },
       {
         "title": "台積馬力全開 今年全台建廠達10座 - 自由時報",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mSWpSQVpKUmlTR3ZpQXNOMUZVV0xZbHhuODdhS245NFpXVnZrSXF1aVhvRTY3RWhULUJvc0RhSkk1UmJONmw2ODMzVlZLYncyaWlsRW1HbEE?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 11:07:51 GMT",
+        "pubDate": "Mon, 21 Dec 2026 06:05:43 GMT",
         "source": "自由時報",
         "category": "CoWoS 先進封裝"
       },
       {
-        "title": "先進製程擴張提速 半導體景氣多軌向上 - 民視財經網",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42S1pXUDgzU1I4M2xBdUVyUlhaazQ0enp0NFlRZ3NFRjNTVkN0c2F2Umptb0lSblp4a2ttamV3bTFxOWpQcDVFTXM3cW9tQ1dza1NkYzh5Qm5fZGhxdlluNFk0Zjl3dw?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 05:43:18 GMT",
-        "source": "民視財經網",
+        "title": "美加強管制代理式AI崛起 台廠34檔吃補 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Bem1nMnJXSXk2UFJoeDBUUllrb25CdnFFVDdiMTVNSUpoSWp3empXdzlBSndsVmh6N0hmUUZab09TNlNGakRheGhQOXQ2UU1VV1pEZkhYOUZfYWpx?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 22:45:00 GMT",
+        "source": "鏡週刊Mirror Media",
+        "category": "CoWoS 先進封裝"
+      },
+      {
+        "title": "CoWoS 擴產潮延燒 材料廠產能吃緊、加速擴廠 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHaDl4NkdYRjc5Z0JpbjFYcDZQSE94b0E3dlVTS01qUU93Vk5mSGF4Y2g2LV9oaVIydmNlT2pmOUFrT3JPT0VtUHEyUmNhWGt5eDRBQzZkajVwZ9IBX0FVX3lxTE11eU1aUmFCc0RjekZMSEFyQTZJY2xOWlJ5SEVRaEQ3ank3dExfXzY4NktjejNXcWs0X0dHVVhZeTQ0bHlRYzJ1bVVhLV96dld5UzNSdXl6X3oyQzI4OTNZ?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
+        "source": "經濟日報",
         "category": "CoWoS 先進封裝"
       },
       {
         "title": "iKnow - 科技產業資訊室",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ekJ2c01uYXc1amdjSmlUUml6NF9hYTdITl9fWTQzZWhZNDdKYmdQNkNnZ09nbXQxM0JQbkYySWlqdmNOQ1RNQm9tLWRHelc1bTR6U0RCa0N1dw?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 10:00:05 GMT",
+        "pubDate": "Sun, 20 Dec 2026 16:00:05 GMT",
         "source": "科技產業資訊室",
-        "category": "CoWoS 先進封裝"
-      },
-      {
-        "title": "台積電還好嗎？ 小摩「這原因」砍CoWoS封裝需求預測 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNa1ZqSmp4dlFHcXZfYXdUQ0FCaWxveFRpanZXZnB0XzY3dXR2ZUNIRTNnVFQzYVVFaV9nZHVVTjJSMXA2aEhhcUVzOUxpMFBDeDdWMjRyNTMxTXFkeUhsRFFRRGJBRjRacHE4ZlZISTFsWlF3ZDdCbGpKaXUzbGVFbmNhUno1bi0yUXlPaDZfcWdIenA1dGhwLXFmWjAtMkdORmFLN05NWFV2Si1SZk5WYUx1Z2EyVDU0bFB6WlNxRWhDY3NGaE5CODcxOGRqSHhSQzZfbHMxejRyWmItVHNObTF4cURIYkd3cW1zd1d0cHdJUVZCLVM0ZndMQ3lIRjVqckNvMFlROEhzOHdia2ZTTHFJZzlGMVlSOEJYWGsxNHdfT0p6cHRJWkl1Y0ZUWnJ0UmwxVmJ3?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 07:10:09 GMT",
-        "source": "Yahoo新聞",
-        "category": "CoWoS 先進封裝"
-      },
-      {
-        "title": "台積電2029先進封裝路線圖拆解：SRAM儲存頻寬最高提升830倍 封裝競賽成AI算力新戰場 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tTkl6eEFrU3ZJeTViWktpckQyTlp6Q2hCNFlZb0ZPMkkwSVVxLVJ1Q3VsQm1rNTY3UjdFenliTXJXR1hQRVNjVmNqb2pFYjg?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 07:50:04 GMT",
-        "source": "鉅亨網",
-        "category": "CoWoS 先進封裝"
-      },
-      {
-        "title": "整理包／台積電供應鏈全解析！護國神山受惠股...先進製程 CoWoS、CoPoS 十大產業鏈一次看 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZLVp5RjlPenFrcTRSSnFmem04R1h0SVZPSzhaVjdZVkJ1UG5WMWl5Tm5Gc2J6Wjlia0g0R3NQa2JkekdsUnRudWNwQWtHcGRpaDNleE5iNEJNc3o4?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 08:00:00 GMT",
-        "source": "經濟日報",
         "category": "CoWoS 先進封裝"
       }
     ],
@@ -338,45 +338,10 @@
         "category": "AI 晶片 GPU"
       },
       {
-        "title": "iKnow - 科技產業資訊室",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WN01yZ19ZNVZZbFhzaHBYRHNaeFZIT0RTNlJ2cVFFQlpHenVrVHl3QklpSUxPbV8waEstY3hSbkk1VS1LMnRYcno0SHpCeGZoRi1WNEs5cVZ5Zw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "source": "科技產業資訊室",
-        "category": "AI 晶片 GPU"
-      },
-      {
-        "title": "Nvidia推「不賣改租」AI晶片新模式 在出口管制與產品過時風險間求平衡 - BigGo 財經",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xXzlYdm5hV2RZSi1EWHZrNVpQbnNaRTBoWWFzWVJUbXFfN1lIbVJobE4taUhyMkRuOHFaOWd4ZVRlUUJpZ0NyNXdkMHpfcDRHc0xLTXlXbFlIMktmWDVyWDczSTJtMDJNMmtYS0hTd1hYcUNCYnJqYUlR?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 18:17:00 GMT",
-        "source": "BigGo 財經",
-        "category": "AI 晶片 GPU"
-      },
-      {
-        "title": "美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell - TechNews 科技新報",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hNEh2UG0xc19NTHl2NTRFLURWcUdwSUIzMEZOcy15LWVISU04ZU0weXlYSVpKSmJiTU9QTW9jVlhzdjdna1lSN29fYkJYNERHUzViV0VINHNCMTlDVGpHeXFXN3lsVFR0aUI0WjFva1JZMkl2WFRWRWk5dw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:31:51 GMT",
-        "source": "TechNews 科技新報",
-        "category": "AI 晶片 GPU"
-      },
-      {
-        "title": "美國宣布47實體列晶片管制黑名單！12家台企及個人入列 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JblFwODd3MW5QZkF2OGlJWDlja2pQU1NmQkk1MkxRa1BjOU1vOTYydF9FQlVYNkZ2YXpMc25HM3VQY0JiNmRiNmxvVVJmblVvVXMyRUNXd1BXNDZGWHU40gFkQVVfeXFMTUU1NmJaT0MybU45SWNBRkJsTWJRQ25mV1ZVaHdZNjQwLW1pZVM3NC1SU0R6ZElUSkk3R28xTWJyOGQyZ0tzbWtCRXlhN0gwWGVGV3loVWs5MjFNZk4tYTlGU1JTZQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 23:35:47 GMT",
-        "source": "自由財經",
-        "category": "AI 晶片 GPU"
-      },
-      {
-        "title": "輝達晶片改租不賣，對誰有利、誰會受傷？一文看懂前因後果與衝擊 - 經理人",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bFlvbnpWTWR1enM4Nnh4VXZPR2Y0a29pV2dhU01JRDFVRkdJbXIwcmhIcGM1cGN6QWVFdVQ5dnJFdmctOGFmcTloRUkzOUZ1aUR3dkJReGZwSlR0M29Hdw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 10:00:00 GMT",
-        "source": "經理人",
-        "category": "AI 晶片 GPU"
-      },
-      {
-        "title": "輝達傳暫停多款AI晶片對中出貨 350億美元訂單受關注 - 科技島",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vcWtfeVEwVzJqaWFZZFBJWWVqS3Flb3NnZzZPUmQxUkxBOW1xQ0RWNVV4UGdvb2R4SzZVeWszT0F2cUJZeFNxTFVWOXJ6RThJc1NwM0tnSHZpb3RzdXdJ?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 03:05:44 GMT",
-        "source": "科技島",
+        "title": "NVIDIA 突停向中國供應合規 AI 晶片 350 億美元訂單或受影響 中國 AI 算力供應再添變數 - 電腦廣場",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjFhdnJzQlVKeTI3NENnLXU0VmVpYmcwVnJ4SHVQZlB5ZThGd19RZTBiNzlwbmF3LUhEZ19NaE95M3Rpam5qM1pfVU9IczdsUHdwNzliUWRtYTZrU0ttOGpJVVhLNnBmajRONE1zYUZvbm5UY3ZCeUNiWlg0S0RPT0ZXNzBQeEpSNEx6SlZSbWNYbmZB?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 12:55:40 GMT",
+        "source": "電腦廣場",
         "category": "AI 晶片 GPU"
       },
       {
@@ -387,10 +352,38 @@
         "category": "AI 晶片 GPU"
       },
       {
+        "title": "輝達傳暫停多款AI晶片對中出貨 350億美元訂單受關注 - 科技島",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vcWtfeVEwVzJqaWFZZFBJWWVqS3Flb3NnZzZPUmQxUkxBOW1xQ0RWNVV4UGdvb2R4SzZVeWszT0F2cUJZeFNxTFVWOXJ6RThJc1NwM0tnSHZpb3RzdXdJ?oc=5",
+        "pubDate": "Sun, 20 Dec 2026 03:05:44 GMT",
+        "source": "科技島",
+        "category": "AI 晶片 GPU"
+      },
+      {
+        "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人 - TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0E1dDNVMDhOclFMS01qanJ0TVBBT3kxM2UzVnhtMWQ2N3VhdVhHd2g4clZRR1FqUWFRYTJVQnJaTi1DcWs0cjl0TmRCWFowbkNjNm5nbTlVUS14eFpNdDBlMzNhd2ZOOXdkRjFUeS1WTmxBYWlET2sydHJaWFhkcGtaNWpEcGRWeUJHY1NFRXZxZXhpbk1NcUNLeFFPTWVNNG16OEh5XzdmSkE?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:10:39 GMT",
+        "source": "TechNews 科技新報",
+        "category": "AI 晶片 GPU"
+      },
+      {
         "title": "融資循環成形？Anthropic傳籌資買GPU、輝達擔保 - 台視全球資訊網",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzZhNTBsdGJvWTNFc0wxQVFRWHRSN2FaUXJidnJ0bmFNcS10ZGE0LWZWdWZ2V0FVTVkyVTByZ0RPR3l5NW9PNDFZVVFGSDJLQTh6b1pKa2VxdlZCeUlYWUNJSHo2UFhxMkRIV25mVm5kUUVnOTVoRFM4aFdTbmpIUnQ0OWxuMWYyZXpOX01hM0dNbEVLdFdLMDB3UjI?oc=5",
         "pubDate": "Thu, 17 Dec 2026 01:17:23 GMT",
         "source": "台視全球資訊網",
+        "category": "AI 晶片 GPU"
+      },
+      {
+        "title": "Nvidia停止出貨中國獲准銷售AI晶片，中國軍方3年內304次採購嘗試 - BigGo 財經",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zc0xBcjA3VDlMVmltR29kVlg3RWs1c09BbG1hQXF2c1BZdHNES3FkUDFuZDNqd3p3WlZsMXlMaU5RSEdIXzZISEpyOUdjZjdHU3dQVlZRM1phbmJzUVR1QU1XQ0stUGp1OFp1RVVXeHY0eWk2N2NLSVJ3?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 03:05:00 GMT",
+        "source": "BigGo 財經",
+        "category": "AI 晶片 GPU"
+      },
+      {
+        "title": "因應美國最嚴晶片管制，AI晶片未來恐「用租的、不是賣的」！緯創旗下緯謙董事長：每顆GPU流向都可溯源| 中央社 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OcVh2UEFvdE9iYnVHTDQ4SldHZG45czExZzg2bURUeTR5X1Jfbjg5MWJ6YWJxZXRTY3Q4WkdDaGdNQnVLNDVjRExsVlhmZw?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 10:17:00 GMT",
+        "source": "風傳媒",
         "category": "AI 晶片 GPU"
       },
       {
@@ -401,13 +394,6 @@
         "category": "AI 晶片 GPU"
       },
       {
-        "title": "黃仁勳不賣晶片改收租更賺！外資試算5年現金流價值達521億美元 - FTNN 新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDdWpjZVZWNllaVTZTdWwyTkkxMzdrQjRtZ1RoSDhBY05McXJaRUZuMmg1QVVfWURCaWp3WFpwaXlOVHBGcEdycEVGVQ?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 12:40:00 GMT",
-        "source": "FTNN 新聞網",
-        "category": "AI 晶片 GPU"
-      },
-      {
         "title": "SpaceX（SPCX）傳攜博通自研 AI 晶片並找台積電代工，馬斯克否認了什麼？ - 口袋證券",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EbWM0MjlPRFNIVzMyZDY5Ykl3UGdOMTFjcERnQWt5SDFtUG9OdWVQdTg2VmNBcGRYRWdlbmRBWWt1R3I0Q2pOcHMzY0ZtSU9ZVHBXS1QwMEpBbjl2ZVJ5ZVNFVGNyUQ?oc=5",
         "pubDate": "Thu, 17 Dec 2026 02:25:44 GMT",
@@ -415,16 +401,30 @@
         "category": "AI 晶片 GPU"
       },
       {
-        "title": "周一誘空成功噴千點？ASIC出貨首超GPU 專家點名「這3檔」 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rbnJQcVkycXE2SFA2QjRyYzJWbDgwTjRGeklkcWhwTWN0VWJ6ZzVWVV8xcXc4ZWhyenNGdmQ0RHl0ZHZ1MFV4UE9QMA?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 19:03:31 GMT",
-        "source": "三立新聞",
+        "title": "黃仁勳不賣晶片改收租更賺！外資試算5年現金流價值達521億美元 - FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDdWpjZVZWNllaVTZTdWwyTkkxMzdrQjRtZ1RoSDhBY05McXJaRUZuMmg1QVVfWURCaWp3WFpwaXlOVHBGcEdycEVGVQ?oc=5",
+        "pubDate": "Sat, 19 Dec 2026 12:40:00 GMT",
+        "source": "FTNN 新聞網",
         "category": "AI 晶片 GPU"
       },
       {
-        "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人 - TechNews 科技新報",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0E1dDNVMDhOclFMS01qanJ0TVBBT3kxM2UzVnhtMWQ2N3VhdVhHd2g4clZRR1FqUWFRYTJVQnJaTi1DcWs0cjl0TmRCWFowbkNjNm5nbTlVUS14eFpNdDBlMzNhd2ZOOXdkRjFUeS1WTmxBYWlET2sydHJaWFhkcGtaNWpEcGRWeUJHY1NFRXZxZXhpbk1NcUNLeFFPTWVNNG16OEh5XzdmSkE?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 06:10:39 GMT",
+        "title": "NVIDIA海外AI晶片改賣為租 傳每小時先收5美元再分潤 - DIGITIMES",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Vk51RFFqaGphUndZTy1KeWdDSy1TbklOaFNTUUdHQXkzQXVQUkhLT05wMEFaSmVsTkdYWDRZajl5ekRSLTNSeHFUN01xbnBPWkVzVXJ4MzJIZnZhcWw3NWtrQW9NQV9kSlFF?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 02:34:00 GMT",
+        "source": "DIGITIMES",
+        "category": "AI 晶片 GPU"
+      },
+      {
+        "title": "台灣晶片獨角獸／繞過輝達GPU超算中心 耐能赴美掛牌劉峻誠：NPU時代來了 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FR0dPbm9VdENmNkt0LWRDVjBRdGhqcmxsd0VFOUlRT3EtV3ZRZVRQRzhYbEtNdWNCRXR3Z0k0UGpid2gwbGVFcmt3VFZJRk1iTUY0djQ4bWhzekU?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 22:28:59 GMT",
+        "source": "鏡週刊Mirror Media",
+        "category": "AI 晶片 GPU"
+      },
+      {
+        "title": "傳輝達對中銷售策略急轉彎，多款合規 AI 晶片出貨喊卡 - TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZVhVcGlXS2p2ZHBPNFVNSFRXUXBuQWFyYjF5OHI4b1pxMWFwM1JUaTNkQjNkT2M4a2NNemVyRF92dEN5ZVlHTW1HclJiUVhoZ0pSNkdVazR3M1FURk1oeGRiMmw2dmNqeGpLdjVZSjlBdHo4aHdDblhpT2I3aVFsX2xDSEJzVEVNOEt3RXpLa0pORmx5Um01U2dZWTNfZw?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:31:08 GMT",
         "source": "TechNews 科技新報",
         "category": "AI 晶片 GPU"
       }
@@ -480,6 +480,20 @@
         "category": "HBM 記憶體"
       },
       {
+        "title": "HBM是什麼？三星追到只差9個百分點，從48GB看懂高頻寬記憶體與台灣供應鏈 - maygoddejia.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81dHQ4R3dJNnR3RlVMQnp1LXJialdacU1XUXpnT08wNURuNEdGaWdqSEoxNTJYZnZDZDB3VHQ3WExaQUQ3QUgyNEFIZnh0ZDdoMTh6N2hGWDl1VkpETFp1OXd1S3E3eE5IZk1BSzFyQVg4Z0dT?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 05:12:55 GMT",
+        "source": "maygoddejia.com.tw",
+        "category": "HBM 記憶體"
+      },
+      {
+        "title": "AI記憶體霸主恐易主！三星HBM明年市占率衝4成 SK海力士面臨超車危機- 財經 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzYUM4RDVHOUw1RGkyWnlBN0Y1eHJEZ0dRS1UyOURqSjZ0Q3BhdlRMX0tWeWVEVnJ4NWRBX0tXa0EzMy1IVXZiLVVpLUczM0RCOW9vLXl1dE5DMHVoNlk4QS1xUW5ySzVEdGZFZXRn?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 15:56:10 GMT",
+        "source": "中時新聞網",
+        "category": "HBM 記憶體"
+      },
+      {
         "title": "美光（MU）：記憶體超級週期的核心引擎 HBM 與 AI 資料中心的供給缺口-穹蒼美股 - CMoney投資網誌",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Bb0ZFcUZfUnFWekpQa3drdU1rWHhGN1JFZWdpUWl0M3ZKa3Q3OWQ4Yk5PZDktZEdDenJSZmZ0U1dYUy05ZGpOT3ZySTUwUFZTSEI3Rnp2dFJNZFZWQXlJMkN0WEI2YUlNVEV1MTNmcnJ0aFk2R0s2SS1EYUxWQWM?oc=5",
         "pubDate": "Wed, 16 Dec 2026 06:02:59 GMT",
@@ -487,24 +501,24 @@
         "category": "HBM 記憶體"
       },
       {
-        "title": "DRAM漲勢超過HBM，Omdia估2028年反轉 - 台視全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVI2bGpJeFNkT2xTdDh3V25qZ2xPZ3VTWnlILTFmajJTWjYyZnVzdC1SRG5mUzlFVTQzQ2xhaHVFX1VHUFl1QmpQcWNFOTRJcFpVWnV0MW02U2JldjBybmt3a3Z1LXRzWTIxMXpIUnRmbzBaMXc1ZnRxcGJPTU91akhzS002U3ZOT0o0VzhLTUJXZw?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 02:01:02 GMT",
+        "title": "《美股主題週報》高密度/頻寬記憶體—MU、STX、WDC - 台視全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVJGdnR0ZlNOTVRLM1p3ekx0SWFCeGNlOWk5REM1R0V1ZWZXdE1laGxHWm9FQUhCQ25VcExnUEZrdWhvSFNBdzMwUVctN3ZFZXRIS29sZFMwT1Vkd2U0UDlrdGk5YlhobG42QjRyU24xbVRpU2l3WmJZUG5zWjhjMTJ5ekJDTmhPV29UZXZtaV8ydw?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 10:49:11 GMT",
         "source": "台視全球資訊網",
         "category": "HBM 記憶體"
       },
       {
-        "title": "記憶體還有撐？ 三強報告出爐 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwdThPcmxzRWNnVWU2RVNZLURjV0lEMjBqSUllSFNJRXhNeW8xV21CQVNhOExCZjRFb1V2N29GdGg2WGVDUkVod09Yaw?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 15:02:34 GMT",
-        "source": "三立新聞",
+        "title": "HBM當紅 三星今年七成獲利仍靠傳統DRAM - 頭條新聞 - 新聞 - MoneyDJ理財網",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmxGZlpneHNzQzMzVHVlckZHQUZlR1FVaF92aUV5cjBpZ3JHcUZ4eXNKYnFNOGw4TXlKczV4YWZsbElHWUFnWFdMUU9ieU5MX0t6NzZpNnU1RkVhMzQzX1NMSWd5SF9JRFRjRmRmdkZydHctelFhQnFoT2FIX0tyMGtiYkk4TUk4aThYakRPbnV4dw?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 02:43:00 GMT",
+        "source": "MoneyDJ理財網",
         "category": "HBM 記憶體"
       },
       {
-        "title": "SK海力士揭16層HBM研究 AI推論速度、容量得分開設計 - 優分析 UAnalyze",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GZWJJOElCSXJQZHVTbVBhUldsNGJOMXM0bmxqd2VfQWlhVlBVcGI1MG1xMVd5MFhxNnhWVEsxb3VhUWpTd1cwdDhvSGRhSHJ4bUM5V0FB?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 07:33:00 GMT",
-        "source": "優分析 UAnalyze",
+        "title": "狠砍記憶體3巨頭目標價！小摩估NAND明年見頂、DRAM跌價 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wbVhSOElubXg3dW5hMjFMM19Bb1ZkV2xCWEVmRm1vSWZFRGE0TlN3Z2w1Smw1c3ktSnJ1WUl2cHY0VzR6S05kYkRjVzQyYVk?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 07:34:00 GMT",
+        "source": "TVBS新聞",
         "category": "HBM 記憶體"
       },
       {
@@ -520,35 +534,21 @@
         "pubDate": "Wed, 16 Dec 2026 12:30:04 GMT",
         "source": "鉅亨網",
         "category": "HBM 記憶體"
-      },
-      {
-        "title": "記憶體超級周期走向劇烈分化? 摩通大砍三大存儲巨頭目標價，預判NAND於2027年率先見頂、HBM漲價潮延續至2028 - 鉅亨號",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzX1A1ZUtueFQwR1A5bFVuNERjald0SjNvXzBBM2pHM2Z1TmVZT0FyYlB1Z0ZUekpMQ0pwbnhoM1VwN0NfNEloZw?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 02:15:12 GMT",
-        "source": "鉅亨號",
-        "category": "HBM 記憶體"
-      },
-      {
-        "title": "東大於 IEDM 發表直立式 HBM 封裝，免矽穿孔一次解決散熱與成本難題 - TechNews 科技新報",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQW5SN2M5Ykp2UFE4LUdDMDQ5VFpwWlhFVEFURHNtbDlKdURpTTJhcDVKZy0wbmY4SEVDdl9QZ3Ribm9IUDRNNGpJSVJ6MkJ2UDBVcmhnbkhreGRnVTlWMHk0YzRIRGJVTGhDN0g2eGFWVHVSdW81dW42QklUV2YtSTAtTS1SQQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 02:37:09 GMT",
-        "source": "TechNews 科技新報",
-        "category": "HBM 記憶體"
       }
     ],
     "半導體設備 材料": [
-      {
-        "title": "產品更新縮短至九個月！SEMI 揭 AI 時代半導體材料業「五大轉變」 - TechNews 科技新報",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcWZQck15UF85aFEwX3prMmVMRWVLZlVkOFNSZGlMZlJONFprSlVHRzIyT0dQQXhiZzc0X2ZZRWotSWEwTEdTbTBGYy02YUlyaFVoWUpCbFZCRWRuY09rZVp0VDlrQQ?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 09:53:51 GMT",
-        "source": "TechNews 科技新報",
-        "category": "半導體設備 材料"
-      },
       {
         "title": "洪進揚：台日半導體業 製程技術與設備材料優勢互補 | 光電半導體 | 商情 - 經濟日報",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OUDFidVhDcjRrWTVaSjJtTm53Z2xZYXg0U3doSkgxMThVcno1Q0JVN0o3NWV0UTdSU0w4SUlmbzh4QndQMVlSZVo5V3luaTNhUlNrNmhoX2lndw?oc=5",
         "pubDate": "Tue, 15 Dec 2026 08:01:41 GMT",
         "source": "經濟日報",
+        "category": "半導體設備 材料"
+      },
+      {
+        "title": "產品更新縮短至九個月！SEMI 揭 AI 時代半導體材料業「五大轉變」 - TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcWZQck15UF85aFEwX3prMmVMRWVLZlVkOFNSZGlMZlJONFprSlVHRzIyT0dQQXhiZzc0X2ZZRWotSWEwTEdTbTBGYy02YUlyaFVoWUpCbFZCRWRuY09rZVp0VDlrQQ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 09:53:51 GMT",
+        "source": "TechNews 科技新報",
         "category": "半導體設備 材料"
       },
       {
@@ -566,6 +566,13 @@
         "category": "半導體設備 材料"
       },
       {
+        "title": "iKnow - 科技產業資訊室",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNbU8wdUQzUjhRbTJ3SlQzSWp4Y0hYNVJDOXRwQVp1M2xjMGlVUEFLUkk4aXdwTUJ0Q1NvU2wzOVVGdlZieXl2WU1USDlOLVREaFlFREZBRFpXdw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 08:00:05 GMT",
+        "source": "科技產業資訊室",
+        "category": "半導體設備 材料"
+      },
+      {
         "title": "雷科明年半導體設備出貨續強 營收估增3成 - 鉅亨網",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ia2RDYkFTamdYVjIyYTVVd08tbXBoV3dDVkExUWxFREpEbWszbmZQQ3VIX3BWS25lR0pvaEdITGx5cEc3NlpIeG45ZElZdlU?oc=5",
         "pubDate": "Fri, 18 Dec 2026 10:49:24 GMT",
@@ -580,13 +587,6 @@
         "category": "半導體設備 材料"
       },
       {
-        "title": "遞延設備陸續出貨，雷科明年營運看向上 - 台視全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0VFYU9ITTZwX05sakhfblFZQ19peWxkdTNRb0xSVlRTZ2xZQmJCbkpZWlByaEx5UXFieExObzl0MWg1Wl9LN1F4YXEySnBEWHJjUVVuYi0tZk5PNkh0ZGRNYlhLbzRRWGZ3MncyakJqTmtCdEozZGUyOGRKd016a2JmQ3BQT1VkYzBiUVd4S2wwSjczbUU0R0ZyMS0?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 10:04:25 GMT",
-        "source": "台視全球資訊網",
-        "category": "半導體設備 材料"
-      },
-      {
         "title": "TEEIA:Tech Taiwan明年破千攤，傳產跨半導體正逢時- 新聞 - MoneyDJ",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUcxWHNDb0ZBVEw1R0tqSTNUVkdOZklkM3pFalRYdmN1X2NId0N2d2pKelhOajBZdGNGRGpQd3lrdGVtXzZTd2Zxbmoyckx1azlqRUJJQzdER3VaZ3Q3azNQU2dOMVNXLTB2dk1DVzUyQ0VoLXRLZlFiVHlHejhrS3g1MVVNd0lMNXJRUjhDMjNhdw?oc=5",
         "pubDate": "Tue, 15 Dec 2026 05:13:00 GMT",
@@ -594,17 +594,17 @@
         "category": "半導體設備 材料"
       },
       {
-        "title": "東洋合成增設感光材料試產設備 加速先進半導體材料驗證 - CTIMES",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSkVkMDgzQzBjQkNLSXVkOGpFX3FBb2NRTXpPTkNiRDVPeU5oSWx0aW9JWEZjVlJ6TUlvS3E2aWpNd0NPM3lPdW9zTWpIUGJ2US1FeHRyUmF4WDJuNmpGRmpIRUZuRkpqdFZWakhHc2hfWlQ4YV94SHhSNlo1dnd0enVMRWhMNm5xb09rWUY4RklVdE1OcFhfYlFZLWVMbTdUOTdXcThUNXJnX0ZBYlg4NmNhdjFnbmJJRjNWYVZyY1RpV0tLZ1d3WUtMbDhXenRVeGpqc0RPdWJIcF9OM1pCOWNYaUdaNFpkbmw0M1M0dlRnaXM?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 15:52:59 GMT",
-        "source": "CTIMES",
-        "category": "半導體設備 材料"
-      },
-      {
         "title": "SK海力士將在日本建立首座半導體生產基地？傳將在宮城縣設先進封測廠 - 信傳媒",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mTHRpNThLQkFTTVRQUC1LR0tTYlhScE9lYkRiSk1oTXNwN2M5UGh3RjVnYU04WmJETHRWMzg4dWJkOUtrUUZHaEhrcDRIcXgtWXRNTktnUUZ5dw?oc=5",
         "pubDate": "Sat, 19 Dec 2026 04:00:26 GMT",
         "source": "信傳媒",
+        "category": "半導體設備 材料"
+      },
+      {
+        "title": "中旗新材(001212.SZ)：公司自身目前並未開展半導體設備製造業務 - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZazhUZkx6OXYxa3JxMWUtb3VLeDVnQ04ydTYtTEx2eVZ2N2hVY0NhZUdTellaOHJmMURLOGNGWDF4b2xJOE9nQUJBeXBKR2RGUlhEMXg5aHlSdGdod1QtUURLT0JoSm41V0E?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 12:11:00 GMT",
+        "source": "TradingView",
         "category": "半導體設備 材料"
       },
       {
@@ -622,28 +622,35 @@
         "category": "半導體設備 材料"
       },
       {
-        "title": "立鑽工業攜手美國指標設備商導入AI智慧CVD產線- 商情 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15ZkprbnJTNGtmMXZvUGNySk1nMnFLbnlyVUxCS2g4Yy0zLTJ6S2xYQXliTWdxZFN0M3dvY0d5X3dzSlpkOE9aNXpwbWJqT0pMS1lnRzlEOGNELVVtNHF3?oc=5",
-        "pubDate": "Fri, 18 Dec 2026 02:28:00 GMT",
-        "source": "工商時報",
+        "title": "晶片設備供應鏈陷缺料困境！關鍵零組件高度仰賴日商，台廠該如何突圍？ - TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wUGJpd0lKdkZHWldWclNkVXg3NS1yaGNFN1JRT281MjdjUWlWRmQ3T1ZZYmVQR290M3NkNXZ4YjJjcXFSWGVyTDhNUnU1MUU3ZlRXbG1RWldILVowdndaNkFlUnlidGR4X295cnZ3?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 10:47:52 GMT",
+        "source": "TechNews 科技新報",
         "category": "半導體設備 材料"
       },
       {
-        "title": "崇越科技策略參股台灣振鑫 布局半導體靜電吸盤商機 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VS2Z0cWFNY0tMTW1hMUJBZEEtNGYtQ00wdG41M28xUjZfOC1OclBIQjVTUEtLeDZuN0xNQzktN2RPZVNSX3JRcFJTdHRYbXc3SDZfblVjQkRqMU1EbGJv0gFkQVVfeXFMTTZKVEgyV2ktVHloYUVaNzZRbzJXalZYUnk4eFZieGFsVHVwRC0zMlVodmxyZlJTX0FzZ3Nrblg5UmRuU3hiMkJSaHZLLU1yVm9SbVk5VzZ4czBsdHkxZGZDbFdGRQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 07:05:33 GMT",
+        "title": "東麗攜手新應材 合資布局台灣半導體材料市場 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUnlHLVZmZHlmNXUwTDc1X3FNWUk1Xzlab1dOMEhKbGtoRWFQSUNzM0o3Y25LSE1nZ0dYWmtWU3FZbUMwRkx3ZFo3VmRCSUJTaWRmMy1vRFdrUXhFUk1v0gFkQVVfeXFMTWM5Ym9aUjRZSWMweU5mSmpFZzNpZ1RISG5SdWxRN0lYOVFNRkUyeUs2R2ZOeEk3MVBXSGFPT2ZaSURuOFBuelZDT29WUUVMTUczVWx6eF9NS2xnSGh4R1FxWkg5Qw?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 07:55:54 GMT",
         "source": "自由財經",
         "category": "半導體設備 材料"
       },
       {
-        "title": "台積電為首大尺寸光罩聯盟再擴大，韓國記憶體大廠 SK 海力士確認加入 - TechNews 科技新報",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObTFVdmdOcUUyaGJ0ck5mUl9jTlhQSTNBNmdoMFk5djNJUE56ZTBJMHZtOVo5WWg0clN5VUVBSjFtUG54Wm5kYVk3OWlOLV9zam5KZkRQX2MxSDNvay1VSE1sM1BCQ0xLcHFXcTJCMVYxLVRRQXJLbV9EMkN5ZHBUVVVzWHJLR3RYRmVZaU5HWFUzbXFPR0d5Q3R5d3Q?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 01:02:09 GMT",
-        "source": "TechNews 科技新報",
+        "title": "遞延設備陸續出貨，雷科明年營運看向上- 新聞 - MoneyDJ",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQamJYdkFMZmhWOTQ4TGZwSDN6Y0NfMGJaN1JydGJ6UlVxVUlzUHZLbGsybkY3aXE2VXFIWXJrQ0hIaWhHREJEYlA3dFNWX21UZ1pYWXZ2OXc3TTc3c3NLWkpBSFdSaTFYemc5RU1YLWxLNno1VGs3RnlPNEI1ajZLNnozU0s3aWdiMWRabEk5YWxtdw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:17:00 GMT",
+        "source": "MoneyDJ",
         "category": "半導體設備 材料"
       }
     ],
     "半導體供應鏈": [
+      {
+        "title": "限制加嚴 台半導體供應鏈5大考驗 - udn",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSzU5OEtWUUJiaWdfUF9JN3FyT3gzOFVGS1BfeTNDSll1blV4c0d5VUl1c1VBVUVNa256TWlKdnJTVC1lRnJ4NEI0dl9EYU1U0gFWQVVfeXFMTkZVWE1EVFpVOTVfSXdEc3ZOVzVuejU3bF91b2tVWmFBdU9mT1pPckFJME1QZVgtWmVDdnNRaGJnbHd2TWtFS3E3QVRLYi1sRjRSOENnb0E?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 16:03:22 GMT",
+        "source": "udn",
+        "category": "半導體供應鏈"
+      },
       {
         "title": "半導體供應鏈加速重組 精準物流成為韌性布局關鍵 - DIGITIMES",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGtILTNIT2lGYmlhcXlFNjRoQ3BEZk5oOE01Rjc1NHM4NEJKX2xjQXZBeUZsczNNdGp4SXBJUkh5b0JnZ2ZmZ080SHlQbGgtSlhubFV2eEppNmRUWm54dVoxNWlnVGlGTUV6U1dTbjl5TEJIdFlPWDNwVXFzV0Z4RDBPbkVCanh0X0lGMnV3?oc=5",
@@ -652,24 +659,24 @@
         "category": "半導體供應鏈"
       },
       {
-        "title": "瞄準先進封裝、光電融合與半導體供應鏈合作契機 洪進揚率 TDUA 赴日交流 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUnd5MHBBdVI0LUl6T1FtWUR6WUFva1NEbTE5eUFVUy0yQUdNR0xRWEk2YVBwTEFnUWZiYmh6aVVleldzYW1JZ1kycnhidkUyc2pPLU95aXFJd9IBX0FVX3lxTFBLNndyM1lPczdvZkxhQVFQOHBTOU9seThIZkZfYW9PV3lRNTNiU0tiUEhMdXJQdFd2OFBYSG5UWHFpZ1pXak8zbTYwbDFqX2RPWEU2THhpdkppRXBhUXlv?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 22:33:53 GMT",
-        "source": "經濟日報",
-        "category": "半導體供應鏈"
-      },
-      {
-        "title": "台日半導體材料合作新局從供應鏈互補走向共同創新- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsOHc1WTlBcnNoNk5GV0pRSUNtOWdqY0xHVURJczFiVTI3TUloTTRUbFN3aG84WGtZT1l3UEdmX3FTQ2RXSGk1R09vaW1nR2VkcFU0VWxRTW5pcS1mQVVZ?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 19:00:00 GMT",
-        "source": "工商時報",
-        "category": "半導體供應鏈"
-      },
-      {
         "title": "晶片之外：從建廠到製程，非典型半導體的隱形產業鏈 - 104職場力",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Sb1gxQmhXYUhVRFhhZjZLSGpiWlY4STBrRm1CUzVmaWJTcHhPYWRSZzk3Y3VNOUZsbzRWMElKSUZpbW9hRk1TS0xYMENDakFxTWxZQWhR?oc=5",
         "pubDate": "Tue, 15 Dec 2026 10:14:13 GMT",
         "source": "104職場力",
+        "category": "半導體供應鏈"
+      },
+      {
+        "title": "台日半導體材料合作新局 從供應鏈互補走向共同創新 - 資誠聯合會計師事務所PwC Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGVvRXF2QTFncE5FRlhDR3dGWEpmS2lmUHVLRWRBc3A0OHo5WUN4NG90ak5nZTdNakJYOWlqTDQxcy1HS3dYV3AwQlN6d1ktdlg3Nmpkbm05djV1d2pvTndVRG1IN2ZRZ3RBNjdhOWd2R0dkYXFiajZweTl3cUNSUHdYNG8zZjlzdHpsMll5NkFyMkNEdEQ4ZjJkZDdmY3ZraFMxMnotZUl6Q3VVSnc?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 01:54:56 GMT",
+        "source": "資誠聯合會計師事務所PwC Taiwan",
+        "category": "半導體供應鏈"
+      },
+      {
+        "title": "科技產業資訊室(iKnow) - 劉佩真 - 科技產業資訊室",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5waW9GYTZSWVo5RktVelU3UnVaMWNtdmR4N1VSc1VKdktJRmNEbzBOY0VFaEhrUmg4c1ZKaW1kNHdrU0FVdmJVZjdITml6RUh6NnVpSERIYnE0dw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "source": "科技產業資訊室",
         "category": "半導體供應鏈"
       },
       {
@@ -694,6 +701,13 @@
         "category": "半導體供應鏈"
       },
       {
+        "title": "美中科技戰又將升級？中國手握3大反制武器，全球半導體供應鏈恐遭波及 | 林彥呈 | 財經 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EbjZkcXFNSU50Vk9pTHJOb3RwWkhWU0hfMUZwUUJKcEExc3BlOUhrdURNTjk0S1NnNWZDTmUyenkyazFHVGk3Uk1ramZ0Zw?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 10:48:00 GMT",
+        "source": "風傳媒",
+        "category": "半導體供應鏈"
+      },
+      {
         "title": "串聯全球半導體供應鏈 淡江校友曹世綸獲國家非營利組織總經理獎 - 蕃新聞",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1ekYyZlR3OGdMcUlvN1hmWk0xYjBkRmJPMlpuR1drOGxra094OHhnSTlDeE5qRFFJeURCMUVxTDlldEU2aWFsdjFWTDd4V3ZPMVE?oc=5",
         "pubDate": "Wed, 16 Dec 2026 08:56:11 GMT",
@@ -708,10 +722,10 @@
         "category": "半導體供應鏈"
       },
       {
-        "title": "ASU副校長沈若蘭拜會台中經發局 聚焦半導體供應鏈與人才培育 - 報新聞 Mega News",
-        "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNdS1ic3JETlIwVENsbUt5MGxLcklUNkNKcXNvclJRb2NXcm5nLUtqdUx0Z0o2RGNFS3BURi1GcGlYSHh2TW00VU5XNU14Mm1zUWJyNVBKSVNvdHdnRzFUM2lxQWZWRFJqQmotVTVWS1VrVUtyeEZnbC1tVllMYTU5d0N5LW0ydXZtZ0xkZm12S3djWW9wZ3JZZ1FvTkxSVmFYc1BibXZicVUyQ0R5bDRfSUszVUVuM0YyNTN2VnVEUTQzdnN0U1RJd29uU1dwS0VyN1I5ekJKRnpKb0ZxLW01STFpam5XZGNfLTJlTHhabnBxdUlfQll4cmgwckYwdlNrWmtoU1FValdCWHdIMGNoZTg3VW93UHlYUkZyUFU1VXhILXRQUEtZenRGZWE2WUpCMzR5Y0k2OFRSZENsMDlZcVJ0UmthQ3dBSlU5b1F5N3VFVnl1UE5fZUNuUE1Jek0?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 05:30:21 GMT",
-        "source": "報新聞 Mega News",
+        "title": "晶片設備供應鏈陷缺料困境！關鍵零組件高度仰賴日商，台廠該如何突圍？ - TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wUGJpd0lKdkZHWldWclNkVXg3NS1yaGNFN1JRT281MjdjUWlWRmQ3T1ZZYmVQR290M3NkNXZ4YjJjcXFSWGVyTDhNUnU1MUU3ZlRXbG1RWldILVowdndaNkFlUnlidGR4X295cnZ3?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 10:47:52 GMT",
+        "source": "TechNews 科技新報",
         "category": "半導體供應鏈"
       },
       {
@@ -734,30 +748,9 @@
         "pubDate": "Tue, 15 Dec 2026 03:27:47 GMT",
         "source": "世界新聞網",
         "category": "半導體供應鏈"
-      },
-      {
-        "title": "兆捷科技發展多樣氣體產品，積極搶攻半導體供應鏈在地化商機| MoneyDJ理財網 - LINE TODAY",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SeUxFUjEtVzdqaTBlMWptSmYzMFpvd19uZTA2MjBtYjBpVFZxYjVqaVpOa0RuYWt2TEtRYWYxRzlBYVMtZml1SkNkRHJNUWRqZm5Dbnpn?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "source": "LINE TODAY",
-        "category": "半導體供應鏈"
-      },
-      {
-        "title": "晶鏈高峰論壇／臺灣首主導半導體設備資安標準| 雜誌 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vZFNuaEIyckRTaENDTHlFWjJ0bV9VOHViTm5aU0xGRGVJS1U3NWlXaDlHWWdmZmRndXVOT1JnbllUZFBjZllZcjB6UXRjdVJq?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 04:59:50 GMT",
-        "source": "UDN",
-        "category": "半導體供應鏈"
       }
     ],
     "半導體 智慧製造": [
-      {
-        "title": "iKnow - 科技產業資訊室",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WN01yZ19ZNVZZbFhzaHBYRHNaeFZIT0RTNlJ2cVFFQlpHenVrVHl3QklpSUxPbV8waEstY3hSbkk1VS1LMnRYcno0SHpCeGZoRi1WNEs5cVZ5Zw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-        "source": "科技產業資訊室",
-        "category": "半導體 智慧製造"
-      },
       {
         "title": "《電機股》上銀集團攻半導體與智慧製造 秀焊接機器人&奈米控制器實力 - 富聯網",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVTF3WlZXYnVyQ1d4dHRpTkxOT2dXc1o5c0EzQmZsZm5TREhaWGhxWjMtNjliTnJSZUlmeVNtYkNnaEdqNzFLN2VJVDVRdVRkeUJSWDYxVng4QkpSU1NNWmtFV1BzUFpaemJqcF9aTlNwRkk3ZUFNeE5MRHhXcG91dWxSSXV2eUIw?oc=5",
@@ -808,10 +801,24 @@
         "category": "半導體 智慧製造"
       },
       {
+        "title": "「智慧國家行動方案」斥資千億美元 國科會：拚10年建置至少2GW主權AI算力 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmV0diZHEybXZscE1CdU5VUXV3RnhnQXVBZGR2OU9uYzlHQ3BkbnZ6UzgtWnJZZzRLc18zOG5MOEZhenI1b3RFNnVaYU84SWM?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 12:43:59 GMT",
+        "source": "鉅亨網",
+        "category": "半導體 智慧製造"
+      },
+      {
         "title": "TWA00 加權指數- 台廠奪精品金銀獎！機器人與半導體技術躍進- 股市爆料同學會 - CMoney",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVRURBcWNQTlU3MTVmTU1TM0p6VE9pSW1tblc1WktfeERoQlN2Yzh1aFNGcDJHNmVNUE40eEtOdC1xaE5ra2VmMHoxcV9Gc3RfQlBGRnU0Wkc?oc=5",
         "pubDate": "Thu, 17 Dec 2026 00:03:49 GMT",
         "source": "CMoney",
+        "category": "半導體 智慧製造"
+      },
+      {
+        "title": "台系IPC業者2026年總體營收估大增33.9% 五大垂直應用齊迎成長利多 - DIGITIMES",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQRi1sSTVVYl9fOWJPMFNlTHd0NF9LWEMxVUMwcVlRckI2UnZYZ0tLTkMtakN6ZnVvMzhjemhoOFhiWGQ3QWp6dTBCNlpuaWZOaF9RWGZnZGlLTzB6d3NkaVdYbzliSGVfSlNkWEMyS2YyRHV0d1ppdmU3TjA?oc=5",
+        "pubDate": "Thu, 17 Dec 2026 02:13:53 GMT",
+        "source": "DIGITIMES",
         "category": "半導體 智慧製造"
       },
       {
@@ -829,13 +836,6 @@
         "category": "半導體 智慧製造"
       },
       {
-        "title": "半導體撐起台灣近半經濟成長？ 韓研究揭台韓產業依賴度差異 - DIGITIMES",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JYzhYaFBQNHBPYXRuUWsxYWNIc0RkRmtheDdaWV84TzBieTVheGdXOUVuM2xiVDZ3aXdUUzZVZ0JRMERTaTFyRURDMVV6ZzVIRjZZU1BzaDhtSlF1MjVkQVEtUjdqSE01a24w?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 18:30:00 GMT",
-        "source": "DIGITIMES",
-        "category": "半導體 智慧製造"
-      },
-      {
         "title": "竹陞科技 (6739) 深度解析：半導體智慧化推手，AI 視覺與非侵入式技術建構護城河 - 913 理財估測站",
         "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5pc3FZNGdncWF2OFdqTkF3Q1NBSnI0MFhRaTUzcEZTNXdJYy1XQTFLTHoxczJXekM0cm5EWUwySF91SG8?oc=5",
         "pubDate": "Fri, 18 Dec 2026 09:57:29 GMT",
@@ -843,17 +843,17 @@
         "category": "半導體 智慧製造"
       },
       {
+        "title": "iKnow - 科技產業資訊室",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKOGlaazI5VUFDSDB2UGZjU3FqVEhBYV9UaC1zNUllYzUwYzVTSHJ0cWQ2ZXkxS1RUZ3VFSUNhUjFFenRMYUhvWTQyZHRLNjZTdXFIQkR2RUVfUQ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "source": "科技產業資訊室",
+        "category": "半導體 智慧製造"
+      },
+      {
         "title": "竹陞科技Q4拚再締新猷 明年展望樂觀 | MoneyDJ理財網 - LINE TODAY",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XbEVrZHlidVFWNFV4NGtjX3FPVk03Zk9qekRTQjUwRzVaamFGSm00LWxXemVHaVBFQi1GWUJNNXpMLWgwTW9Zcjc3VEcxTG4wdHd4VFh3?oc=5",
         "pubDate": "Thu, 17 Dec 2026 03:34:54 GMT",
         "source": "LINE TODAY",
-        "category": "半導體 智慧製造"
-      },
-      {
-        "title": "iKnow - 科技產業資訊室",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wbjZjcmQyQklfRzR4UEFUVE5MVVNuWnRJVTJaQU5VdV9rM0lmcFV4NnVOS1lUc3JocnpVT0kzdFNqWHc3TW9uWDNJSlpNSC0xYWRXeUV4eDZOdw?oc=5",
-        "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
-        "source": "科技產業資訊室",
         "category": "半導體 智慧製造"
       }
     ]
